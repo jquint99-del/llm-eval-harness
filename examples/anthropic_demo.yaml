@@ -1,0 +1,10 @@
+# Requires: export ANTHROPIC_API_KEY=...
+provider:
+  name: anthropic
+  model: claude-sonnet-4-6
+  temperature: 0.0
+dataset: datasets/capitals.yaml
+scorers:
+  - name: exact_match
+report:
+  out_dir: ./runs

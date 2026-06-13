@@ -15,6 +15,13 @@ def build_provider(cfg: dict) -> Provider:
             responses=cfg.get("responses", {}),
             default=cfg.get("default", "MOCK"),
         )
+    if name == "anthropic":
+        from evalharness.providers.anthropic import AnthropicProvider
+
+        return AnthropicProvider(
+            model=cfg.get("model", "claude-sonnet-4-6"),
+            temperature=cfg.get("temperature", 0.0),
+        )
     raise ValueError(f"Unknown provider: {name}")
 
 
