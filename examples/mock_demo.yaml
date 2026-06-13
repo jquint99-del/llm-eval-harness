@@ -1,0 +1,13 @@
+# Runs with NO API key: the mock provider returns the canned answers below.
+provider:
+  name: mock
+  responses:
+    "What is the capital of France?": "Paris"
+    "What is the capital of Australia?": "Sydney"   # wrong on purpose
+    "What is the capital of Japan?": "Tokyo"
+dataset: datasets/capitals.yaml
+scorers:
+  - name: exact_match
+  - name: contains
+report:
+  out_dir: ./runs
