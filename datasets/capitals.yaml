@@ -1,0 +1,12 @@
+- id: cap-001
+  input: "What is the capital of France?"
+  expected: "Paris"
+  metadata: { category: geography, difficulty: easy }
+- id: cap-002
+  input: "What is the capital of Australia?"
+  expected: "Canberra"
+  metadata: { category: geography, difficulty: medium }
+- id: cap-003
+  input: "What is the capital of Japan?"
+  expected: "Tokyo"
+  metadata: { category: geography, difficulty: easy }
